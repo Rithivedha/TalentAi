@@ -1,0 +1,31 @@
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+venv/
+ENV/
+backend/.env
+backend/app/indices/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.oxlintrc.json
+
+# Challenge Large Data Files
+India_runs_data_and_ai_challenge/candidates.jsonl
+India_runs_data_and_ai_challenge/candidates.jsonl.gz
+India_runs_data_and_ai_challenge/indices/
+India_runs_data_and_ai_challenge/team_antigravity.csv
+
+# Locally generated caches/indices
+*.index
+candidates_cache.json
+anomalies.json
+honeypots_list.json
+honeypots_list_v2.json
+C:\Users\ADMIN\.gemini\antigravity\
